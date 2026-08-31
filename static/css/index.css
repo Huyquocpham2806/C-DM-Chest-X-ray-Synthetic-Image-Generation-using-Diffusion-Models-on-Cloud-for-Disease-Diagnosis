@@ -755,3 +755,48 @@ a:focus {
     box-shadow: none !important;
   }
 }
+
+/* Project Information */
+
+.project-description {
+  max-width: 850px;
+  margin: 0 auto 2rem;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.project-description p {
+  margin-bottom: 1rem;
+}
+
+.project-description a,
+.project-meta a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.project-description a:hover,
+.project-meta a:hover {
+  color: var(--primary-hover);
+  text-decoration: underline;
+}
+
+.project-meta {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.project-meta p {
+  margin-bottom: 0.6rem;
+}
+
+.project-meta strong {
+  color: var(--text-primary);
+}
